@@ -1,0 +1,48 @@
+<script type="text/javascript">
+    RED.nodes.registerType('relexboxl-config', {
+        category: 'config',
+        color: '#a6bbcf',
+        defaults: {
+            name: { value: "" },
+            host: { value: "localhost", required: true },
+            port: { value: 13013, required: true, validate: RED.validators.number() },
+            debugtcp: { value: false }
+        },
+        oneditsave: Save,
+        oneditprepare: Restore,
+        label: function() {
+            return this.name || "RelexBox Config";
+        }
+    });
+
+    function Save() {
+        if($('#node-config-input-debugtcp').is(":checked")) {
+            this.debugtcp = true;
+        } else {
+            this.debugtcp = false;
+        }
+    }
+
+    function Restore() {
+         $('#node-config-input-debugtcp').prop('checked', this.debugtcp);
+    }
+</script>
+
+<script type="text/html" data-template-name="relexboxl-config">
+    <div class="form-row">
+        <label for="node-config-input-name"><i class="fa fa-tag"></i> Name</label>
+        <input type="text" id="node-config-input-name" placeholder="Name">
+    </div>
+    <div class="form-row">
+        <label for="node-config-input-host"><i class="fa fa-globe"></i> Host</label>
+        <input type="text" id="node-config-input-host" placeholder="localhost">
+    </div>
+    <div class="form-row">
+        <label for="node-config-input-port"><i class="fa fa-plug"></i> Port</label>
+        <input type="number" id="node-config-input-port" placeholder="13013">
+    </div>
+    <div class="form-row">
+        <label for="node-config-input-debugtcp" style="width:130px"><i class="fa fa-debug"></i> Debug</label>
+        <input type="checkbox" id="node-config-input-debugtcp">
+    </div>
+</script>

@@ -1,0 +1,39 @@
+{
+  "name": "@kontrolojik/node-red-carbon-relexbox",
+  "version": "1.0.0",
+  "description": "Node RED module for Relexbox product manufactured by Kontrolojik LTD",
+  "main": "carbon-relexbox-config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+        "node-red",
+        "carbon",
+        "relexbox",
+        "relay",
+        "relays",
+        "inputs",
+        "control",
+        "kontrolojik"
+    ],
+  "author": "Kontrolojik LTD",
+  "license": "GPL-3.0",
+    "node-red": {
+        "version": ">=2.0.0",
+        "nodes": {
+            "carbon-relexbox-config": "carbon-relexbox-config.js",
+            "carbon-relexbox-input": "carbon-relexbox-input.js",
+            "carbon-relexbox-relay": "carbon-relexbox-relay.js",
+            "carbon-relexbox-relay-on": "carbon-relexbox-relay-on.js",
+            "carbon-relexbox-relay-off": "carbon-relexbox-relay-off.js",
+            "carbon-relexbox-relay-toggle": "carbon-relexbox-relay-toggle.js",
+            "carbon-relexbox-group-on": "carbon-relexbox-group-on.js",
+            "carbon-relexbox-group-off": "carbon-relexbox-group-off.js",
+            "carbon-relexbox-preset": "carbon-relexbox-preset.js"
+        }
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {}
+}
