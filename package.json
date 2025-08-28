@@ -16,6 +16,14 @@
         "control",
         "kontrolojik"
     ],
+  "homepage": "https://github.com/Kontrolojik/node-red-carbon-relexbox",
+  "bugs": {
+      "url": "https://github.com/Kontrolojik/node-red-carbon-relexbox/issues"
+  },
+  "repository": {
+      "type": "git",
+      "url": "git+https://github.com:Kontrolojik/node-red-carbon-relexbox.git"
+  },
   "author": "Kontrolojik LTD",
   "license": "GPL-3.0",
     "node-red": {

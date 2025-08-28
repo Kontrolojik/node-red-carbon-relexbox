@@ -58,5 +58,5 @@ module.exports = function(RED) {
             clientManager.removeListener(this);
         });
     }
-    RED.nodes.registerType("relexboxl-input", RelexBoxInputNode);
+    RED.nodes.registerType("carbon-relexbox-input", RelexBoxInputNode);
 } 

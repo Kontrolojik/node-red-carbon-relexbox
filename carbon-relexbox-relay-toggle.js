@@ -41,5 +41,5 @@ module.exports = function(RED) {
             clientManager.removeListener(this);
         });
     }
-    RED.nodes.registerType("relexboxl-relay-toggle", RelexBoxRelayToggleNode);
+    RED.nodes.registerType("carbon-relexbox-relay-toggle", RelexBoxRelayToggleNode);
 } 

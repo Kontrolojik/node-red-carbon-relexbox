@@ -436,5 +436,5 @@ module.exports = function(RED) {
             }
         });
     }
-    RED.nodes.registerType("relexboxl-config", RelexBoxConfigNode);
+    RED.nodes.registerType("carbon-relexbox-config", RelexBoxConfigNode);
 } 

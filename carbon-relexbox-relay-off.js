@@ -39,5 +39,5 @@ module.exports = function(RED) {
             }
         });
     }
-    RED.nodes.registerType("relexboxl-relay-off", RelexBoxRelayOffNode);
+    RED.nodes.registerType("carbon-relexbox-relay-off", RelexBoxRelayOffNode);
 } 

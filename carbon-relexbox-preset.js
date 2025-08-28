@@ -44,5 +44,5 @@ module.exports = function(RED) {
             clientManager.removeListener(this);
         });
     }
-    RED.nodes.registerType("relexboxl-preset", RelexBoxPresetNode);
+    RED.nodes.registerType("carbon-relexbox-preset", RelexBoxPresetNode);
 } 

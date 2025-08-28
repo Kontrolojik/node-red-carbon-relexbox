@@ -1,10 +1,10 @@
 <script type="text/javascript">
-    RED.nodes.registerType('relexboxl-group-on', {
+    RED.nodes.registerType('carbon-relexbox-group-on', {
         category: 'relexbox',
         color: '#a6bbcf',
         defaults: {
             name: { value: "" },
-            config: { value: "", type: "relexboxl-config", required: true },
+            config: { value: "", type: "carbon-relexbox-config", required: true },
             groupIndex: { value: 1, validate: RED.validators.number(), min: 1, max: 4 }
         },
         inputs: 1,
@@ -16,7 +16,7 @@
     });
 </script>
 
-<script type="text/html" data-template-name="relexboxl-group-on">
+<script type="text/html" data-template-name="carbon-relexbox-group-on">
     <div class="form-row">
         <label for="node-input-name"><i class="fa fa-tag"></i> Name</label>
         <input type="text" id="node-input-name" placeholder="Name">

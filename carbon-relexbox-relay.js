@@ -77,5 +77,5 @@ module.exports = function(RED) {
             clientManager.removeListener(this);
         });
     }
-    RED.nodes.registerType("relexboxl-relay", RelexBoxRelayNode);
+    RED.nodes.registerType("carbon-relexbox-relay", RelexBoxRelayNode);
 } 

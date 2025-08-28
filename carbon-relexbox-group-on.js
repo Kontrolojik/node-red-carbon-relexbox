@@ -41,5 +41,5 @@ module.exports = function(RED) {
             clientManager.removeListener(this);
         });
     }
-    RED.nodes.registerType("relexboxl-group-on", RelexBoxGroupOnNode);
+    RED.nodes.registerType("carbon-relexbox-group-on", RelexBoxGroupOnNode);
 } 
