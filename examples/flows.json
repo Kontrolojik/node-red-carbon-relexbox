@@ -1,0 +1,376 @@
+[
+    {
+        "id": "fd8b21e34744c990",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3be51844741e9b3b",
+        "type": "debug",
+        "z": "fd8b21e34744c990",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "a58825934378dbd0",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 140,
+        "wires": [
+            [
+                "876634453d635302"
+            ]
+        ]
+    },
+    {
+        "id": "2570e676368671b5",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "OFF",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 220,
+        "wires": [
+            [
+                "876634453d635302"
+            ]
+        ]
+    },
+    {
+        "id": "04398834a85cb19d",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 380,
+        "wires": [
+            [
+                "485763b0740f751a"
+            ]
+        ]
+    },
+    {
+        "id": "60f735a2bec56663",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 440,
+        "wires": [
+            [
+                "960c487fca5c0861"
+            ]
+        ]
+    },
+    {
+        "id": "6ec7726f370269e8",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 500,
+        "wires": [
+            [
+                "c7e80c8a4e5f34be"
+            ]
+        ]
+    },
+    {
+        "id": "8f6b791deebe8868",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 700,
+        "wires": [
+            [
+                "1a25866b444b4d1c"
+            ]
+        ]
+    },
+    {
+        "id": "4daf17f40cf0e55f",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 760,
+        "wires": [
+            [
+                "64ce83c855ba37fa"
+            ]
+        ]
+    },
+    {
+        "id": "157cf78af1ca3105",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 920,
+        "wires": [
+            [
+                "cf463f56f15379d9"
+            ]
+        ]
+    },
+    {
+        "id": "3a108d3aa88a6908",
+        "type": "inject",
+        "z": "fd8b21e34744c990",
+        "name": "ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 250,
+        "y": 980,
+        "wires": [
+            [
+                "4018b3866e88bcd6"
+            ]
+        ]
+    },
+    {
+        "id": "876634453d635302",
+        "type": "carbon-relexbox-relay",
+        "z": "fd8b21e34744c990",
+        "name": "",
+        "config": "40a6ea3d7c1dedff",
+        "relayIndex": 1,
+        "relayState": false,
+        "x": 440,
+        "y": 160,
+        "wires": [
+            [
+                "3be51844741e9b3b"
+            ]
+        ]
+    },
+    {
+        "id": "c633db5eb460efda",
+        "type": "carbon-relexbox-input",
+        "z": "fd8b21e34744c990",
+        "name": "",
+        "config": "40a6ea3d7c1dedff",
+        "inputIndex": 1,
+        "inputState": false,
+        "x": 440,
+        "y": 80,
+        "wires": [
+            [
+                "3be51844741e9b3b"
+            ]
+        ]
+    },
+    {
+        "id": "485763b0740f751a",
+        "type": "carbon-relexbox-relay-on",
+        "z": "fd8b21e34744c990",
+        "name": "Relay-1-on",
+        "config": "40a6ea3d7c1dedff",
+        "relayIndex": 1,
+        "x": 410,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "960c487fca5c0861",
+        "type": "carbon-relexbox-relay-off",
+        "z": "fd8b21e34744c990",
+        "name": "Relay-1-off",
+        "config": "40a6ea3d7c1dedff",
+        "relayIndex": 1,
+        "x": 410,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "c7e80c8a4e5f34be",
+        "type": "carbon-relexbox-relay-toggle",
+        "z": "fd8b21e34744c990",
+        "name": "Relay-1-toggle",
+        "config": "40a6ea3d7c1dedff",
+        "relayIndex": 1,
+        "x": 420,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "1a25866b444b4d1c",
+        "type": "carbon-relexbox-group-on",
+        "z": "fd8b21e34744c990",
+        "name": "Group-1-on",
+        "config": "40a6ea3d7c1dedff",
+        "groupIndex": 1,
+        "x": 410,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "64ce83c855ba37fa",
+        "type": "carbon-relexbox-group-off",
+        "z": "fd8b21e34744c990",
+        "name": "Group-1-off",
+        "config": "40a6ea3d7c1dedff",
+        "groupIndex": 1,
+        "x": 410,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "cf463f56f15379d9",
+        "type": "carbon-relexbox-preset",
+        "z": "fd8b21e34744c990",
+        "name": "Preset-1",
+        "config": "40a6ea3d7c1dedff",
+        "presetIndex": 1,
+        "x": 400,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "4018b3866e88bcd6",
+        "type": "carbon-relexbox-preset",
+        "z": "fd8b21e34744c990",
+        "name": "Preset-2",
+        "config": "40a6ea3d7c1dedff",
+        "presetIndex": "2",
+        "x": 400,
+        "y": 980,
+        "wires": []
+    },
+    {
+        "id": "40a6ea3d7c1dedff",
+        "type": "carbon-relexbox-config",
+        "name": "",
+        "host": "172.16.16.109",
+        "port": 13013,
+        "debugtcp": true
+    },
+    {
+        "id": "0958e5bb551defd0",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@kontrolojik/node-red-carbon-relexbox": "1.0.0"
+        }
+    }
+]
